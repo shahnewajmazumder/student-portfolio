@@ -57,27 +57,6 @@ A simple e-commerce website project demonstrating the fundamentals of an online 
 
 The main objective of this portfolio is to build a professional online presence, demonstrate my web development skills, and showcase projects developed during my academic and practical learning.
 
-## 💻 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/shahnewajmazumder/student-portfolio.git
-```
-
-### 2. Open the Project
-
-Navigate to the project directory:
-
-```bash
-cd student-portfolio
-```
-
-### 3. Run the Website
-
-Open `index.html` in any modern web browser.
-
-You can also open the project directly in **Visual Studio Code** and use a live server extension for development.
 
 ## 👨‍💻 Author
 
